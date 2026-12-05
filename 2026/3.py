@@ -22,7 +22,6 @@ trees = [k+i*1j for i, line in enumerate(data) for k in line]
 count2 = 0
 for t1, t2 in combinations(trees, 2):
     if t1.real < t2.real and t1.imag < t2.imag and t1+(t2-t1)*1j in trees and t2+(t2-t1)*1j in trees:
-        # print(t1, t2,t2-t1,(t2-t1)*1j, t1+(t2-t1)*1j, t2+(t2-t1)*1j)
         count2 += 1
         
 print(count2+count1)
