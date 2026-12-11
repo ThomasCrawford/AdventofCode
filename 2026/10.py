@@ -61,13 +61,6 @@ def get_goal(board):
 def neighbors(x, board):
     return [tuple(z if board[z+d]=="#" else z+d for z in x) for d in dirs]
 
-
-# def dist_remaining(x,goal):
-#     return int(max(
-#         abs(z.real-g.real) + abs(z.imag-g.imag)
-#         for z,g in zip(x,goal)
-#         ) )
-
 def dist_remaining(x, dist):
     return max(dist[z][0] for z in x)
 
